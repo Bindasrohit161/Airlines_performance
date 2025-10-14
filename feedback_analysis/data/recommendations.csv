@@ -1,0 +1,9 @@
+airline,avg_rating,negative_feedback_pct,primary_issue,recommendations
+Virgin Australia,3.11,27.6,Lost Baggage,"['Upgrade baggage tracking systems', 'Improve baggage handling procedures']"
+Regional Express,3.17,27.1,Poor Communication,[]
+Tigerair,3.2,28.8,Cancellation,"['Improve operational efficiency and schedule reliability', 'Enhance communication during disruptions']"
+Alliance Airlines,3.21,23.8,Lost Baggage,"['Upgrade baggage tracking systems', 'Improve baggage handling procedures']"
+QantasLink,3.21,25.7,Poor Communication,[]
+Rex,3.23,23.8,Delay,"['Improve operational efficiency and schedule reliability', 'Enhance communication during disruptions']"
+Qantas,3.23,25.1,Cancellation,"['Improve operational efficiency and schedule reliability', 'Enhance communication during disruptions']"
+Jetstar,3.32,21.6,Lost Baggage,"['Upgrade baggage tracking systems', 'Improve baggage handling procedures']"
