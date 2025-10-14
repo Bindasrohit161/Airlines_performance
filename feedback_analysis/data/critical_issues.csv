@@ -1,0 +1,9 @@
+airline,critical_count,avg_rating,top_issues,response_rate,resolution_rate
+Virgin Australia,74,1.4864864864864864,"{'Lost Baggage': 31, 'Cancellation': 28, 'Delay': 24}",50.0,58.108108108108105
+Regional Express,72,1.4444444444444444,"{'Poor Communication': 31, 'Lost Baggage': 26, 'Cancellation': 23}",59.72222222222222,43.05555555555556
+Tigerair,70,1.4142857142857144,"{'Cancellation': 24, 'Poor Service': 22, 'Lost Baggage': 21}",51.42857142857142,41.42857142857143
+QantasLink,62,1.2903225806451613,"{'Poor Communication': 25, 'Poor Service': 23, 'Lost Baggage': 23}",48.38709677419355,56.451612903225815
+Qantas,61,1.459016393442623,"{'Cancellation': 30, 'Poor Service': 22, 'Uncomfortable Seats': 21}",59.01639344262295,62.295081967213115
+Jetstar,58,1.4655172413793103,"{'Lost Baggage': 27, 'Delay': 20, 'Cancellation': 19}",48.275862068965516,51.724137931034484
+Alliance Airlines,57,1.5614035087719298,"{'Lost Baggage': 25, 'Cancellation': 23, 'Delay': 19}",50.877192982456144,49.122807017543856
+Rex,55,1.509090909090909,"{'Delay': 22, 'Lost Baggage': 21, 'Poor Communication': 18}",58.18181818181818,52.72727272727272

@@ -1,0 +1,9 @@
+{
+  "total_feedback": 2000,
+  "average_rating": 3.2085,
+  "top_airline": "Jetstar",
+  "bottom_airline": "Virgin Australia",
+  "most_common_issue": "Lost Baggage",
+  "critical_issues_total": 509,
+  "average_nps": 14.0375
+}
