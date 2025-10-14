@@ -55,26 +55,41 @@ def show_page(params):
         mask = df[action_col].fillna('').astype(str).str.strip().str.lower() != 'sufficient'
         return df[mask]
 
-    def render_alerts(df, title, name_cols):
+    def _alert_card_html(row, name_cols):
+        """Return HTML for a single alert card."""
+        primary_parts = []
+        for col_name in name_cols:
+            if col_name in row and pd.notnull(row[col_name]):
+                primary_parts.append(str(row[col_name]))
+        primary = ' • '.join(primary_parts) if primary_parts else 'Item'
+        action_text = str(row.get('Action_Needed', '')).strip()
+        return (
+            f"""
+            <div class='alert-item'>
+                <div class='hdr'>{primary}<span class='pill'>Action Needed</span></div>
+                <div class='sub'>{action_text}</div>
+            </div>
+            """
+        )
+
+    def render_alerts(df, title, name_cols, num_cols: int = 4):
         st.markdown(f"<div class='section-title'>{title}</div>", unsafe_allow_html=True)
         if df is None or df.empty:
             st.info("No action needed.")
             return
 
         st.markdown(f"<div class='count'>{len(df)} items need action</div>", unsafe_allow_html=True)
-        for _, row in df.iterrows():
-            # Build a simple, business-friendly line
-            primary = ' • '.join([str(row[c]) for c in name_cols if c in row and pd.notnull(row[c])])
-            action_text = str(row.get('Action_Needed', '')).strip()
-            st.markdown(
-                f"""
-                <div class='alert-item'>
-                    <div class='hdr'>{primary}<span class='pill'>Action Needed</span></div>
-                    <div class='sub'>{action_text}</div>
-                </div>
-                """,
-                unsafe_allow_html=True,
-            )
+
+        # Render cards in a responsive grid (num_cols cards per row)
+        total_rows = len(df)
+        for start in range(0, total_rows, num_cols):
+            cols = st.columns(num_cols)
+            for offset, col in enumerate(cols):
+                idx = start + offset
+                if idx >= total_rows:
+                    break
+                row = df.iloc[idx]
+                col.markdown(_alert_card_html(row, name_cols), unsafe_allow_html=True)
 
     ########################################################################
     # UI Layout
